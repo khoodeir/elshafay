@@ -1,0 +1,35 @@
+3:"$Sreact.fragment"
+4:"/elshafay/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/elshafay/_next/static/chunks/2y0dcrknaim0l.js"
+e:"/elshafay/_next/static/chunks/0amyj37w9ha8e.js"
+f:"/elshafay/_next/static/chunks/3s7kirj6_7ndv.js"
+10:"/elshafay/_next/static/chunks/3ou2m56bxf_vp.js"
+11:"/elshafay/_next/static/chunks/1d8dun22kf0oc.js"
+12:I[22016,["$4","$d","$e","$f","$10","$11"],""]
+13:I[95285,["$4","$d","$e","$f","$10","$11"],"GradePacks"]
+14:I[75442,["$4","$d","$e","$f","$10","$11"],"GradeLectures"]
+15:I[97367,["$4"],"OutletBoundary"]
+16:"$Sreact.suspense"
+19:"ViewportBoundary"
+1a:I[97367,["$4"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$4"],"$1b"]
+1d:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"wrap py-10 sm:py-14","children":[["$","h1",null,{"className":"text-4xl leading-snug sm:text-5xl sm:leading-snug","children":["محاضرات ","تالتة ثانوي"]}],["$","nav",null,{"aria-label":"اختار صفك","className":"mt-6 flex flex-wrap gap-3 px-1.5","children":[["$","$L12","1",{"href":"/grades/1","className":"plate press font-display grid min-h-12 place-items-center px-4 text-lg font-black whitespace-nowrap sm:px-6 sm:text-xl","children":["$","span",null,{"children":["أولى",["$","span",null,{"className":"max-sm:sr-only","children":[" ","ثانوي"]}]]}]}],["$","$L12","2",{"href":"/grades/2","className":"plate press font-display grid min-h-12 place-items-center px-4 text-lg font-black whitespace-nowrap sm:px-6 sm:text-xl","children":["$","span",null,{"children":["تانية",["$","span",null,{"className":"max-sm:sr-only","children":[" ","ثانوي"]}]]}]}],["$","$L12","3",{"href":"/grades/3","aria-current":"page","className":"plate press font-display grid min-h-12 place-items-center px-4 text-lg font-black whitespace-nowrap sm:px-6 sm:text-xl","children":["$","span",null,{"children":["تالتة",["$","span",null,{"className":"max-sm:sr-only","children":[" ","ثانوي"]}]]}]}]]}],["$","h2",null,{"className":"mt-10 mb-6 border-b border-line pb-3 text-3xl sm:text-4xl","children":"الباقات"}],["$","$L13",null,{"grade":3}],["$","h2",null,{"className":"mt-16 border-b border-line pb-3 text-3xl sm:text-4xl","children":"كل محاضرة لوحدها"}],["$","p",null,{"className":"mt-2 text-muted","children":"كل محاضرة كاملة بشرحها وواجبها وتسميعها وامتحاناتها. تقدر تشتريها لوحدها من غير باقة."}],["$","$L14",null,{"grade":3}]]}],[["$","script","script-0",{"src":"/elshafay/_next/static/chunks/1d8dun22kf0oc.js","async":true}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"grade","t":"d","k":"3","s":[]},"h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"grades","h":262208,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(site)","h":262144,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#2a3da6"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"محاضرات الصف الثالث الثانوي | أ. عبدالله الشافعي"}],["$","meta","1",{"name":"description","content":"حصص إنجليزي مسجّلة لطلاب ثانوي مع أ. عبدالله الشافعي: اتفرج وقت ما تحب، وحل واجب بتصحيح فوري بعد كل محاضرة."}],["$","link","2",{"rel":"manifest","href":"/elshafay/manifest.webmanifest"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","meta","4",{"property":"og:title","content":"أ. عبدالله الشافعي | إنجليزي ثانوي"}],["$","meta","5",{"property":"og:description","content":"حصص إنجليزي مسجّلة لطلاب ثانوي مع أ. عبدالله الشافعي: اتفرج وقت ما تحب، وحل واجب بتصحيح فوري بعد كل محاضرة."}],["$","meta","6",{"property":"og:locale","content":"ar_EG"}],["$","meta","7",{"property":"og:image","content":"https://khoodeir.github.io/elshafay/opengraph-image.png?opengraph-image.0ju5fjpnczgzi.png"}],["$","meta","8",{"property":"og:image:type","content":"image/png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"أ. عبدالله الشافعي | إنجليزي ثانوي"}],["$","meta","14",{"name":"twitter:description","content":"حصص إنجليزي مسجّلة لطلاب ثانوي مع أ. عبدالله الشافعي: اتفرج وقت ما تحب، وحل واجب بتصحيح فوري بعد كل محاضرة."}],["$","meta","15",{"name":"twitter:image","content":"https://khoodeir.github.io/elshafay/opengraph-image.png?opengraph-image.0ju5fjpnczgzi.png"}],["$","meta","16",{"name":"twitter:image:type","content":"image/png"}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/elshafay/icon.svg?icon.17ge6qqp40_j-.svg","sizes":"any","type":"image/svg+xml"}],["$","link","20",{"rel":"apple-touch-icon","href":"/elshafay/apple-icon.png?apple-icon.02ld6icmp7d8w.png","sizes":"180x180","type":"image/png"}],["$","$L1d","21",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$9"}},"u":"$@1f","b":"ivQAcwRfdme21cFbyFWav"}
+17:null
+1f:true
+9:300
+9:C
+b:"$undefined"
+7:"$undefined"
+1e:"$undefined"
+18:"$undefined"

@@ -1,0 +1,11 @@
+:HL["/elshafay/_next/static/chunks/16wmk3ezhfrp6.css","style"]
+:HL["/elshafay/_next/static/chunks/1vz9v-kt7b-j1.css","style"]
+:HL["/elshafay/_next/static/media/420d6ef977b34540-s.p.0-uv4l43gdmt7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/elshafay/_next/static/media/65341aea9fb91af5.p.1dqa_6e_ad4sj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/elshafay/_next/static/media/86a1d46cc2df808b-s.p.2_-nf4p57xbnh.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/elshafay/_next/static/media/941d061a2bd9e7fe-s.p.3ik2qu-u9tgho.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/elshafay/_next/static/media/name_banner-s.p.2yv0780sanljj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/elshafay/_next/static/chunks/1i99f0zi0pqp4.css","style"]
+2:[["children",{"s":"__PAGE__","h":128}]]
+1:[["children",{"s":"(site)","c":"$Q2"}]]
+0:{"b":"ivQAcwRfdme21cFbyFWav","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

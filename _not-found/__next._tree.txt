@@ -1,0 +1,5 @@
+:HL["/elshafay/_next/static/chunks/16wmk3ezhfrp6.css","style"]
+:HL["/elshafay/_next/static/chunks/1vz9v-kt7b-j1.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
+0:{"b":"ivQAcwRfdme21cFbyFWav","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
