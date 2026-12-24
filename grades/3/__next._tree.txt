@@ -1,0 +1,11 @@
+:HL["/elshafay/_next/static/chunks/11t7bfcjqsu-s.css","style"]
+:HL["/elshafay/_next/static/chunks/04fduleua1w3j.css","style"]
+:HL["/elshafay/_next/static/media/420d6ef977b34540-s.p.0-uv4l43gdmt7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/elshafay/_next/static/media/65341aea9fb91af5.p.1dqa_6e_ad4sj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/elshafay/_next/static/media/86a1d46cc2df808b-s.p.2_-nf4p57xbnh.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/elshafay/_next/static/media/941d061a2bd9e7fe-s.p.3ik2qu-u9tgho.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"grade","t":"d","k":"3","s":[]},"h":131168,"c":"$Q4"}]]
+2:[["children",{"s":"grades","h":262208,"c":"$Q3"}]]
+1:[["children",{"s":"(site)","h":262144,"c":"$Q2"}]]
+0:{"b":"TRQc9O8PyedI7ebCDnbt1","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

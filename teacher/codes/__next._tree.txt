@@ -1,0 +1,11 @@
+:HL["/elshafay/_next/static/chunks/11t7bfcjqsu-s.css","style"]
+:HL["/elshafay/_next/static/chunks/04fduleua1w3j.css","style"]
+:HL["/elshafay/_next/static/chunks/3bth3w7zkn0us.css","style"]
+:HL["/elshafay/_next/static/media/420d6ef977b34540-s.p.0-uv4l43gdmt7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/elshafay/_next/static/media/65341aea9fb91af5.p.1dqa_6e_ad4sj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/elshafay/_next/static/media/86a1d46cc2df808b-s.p.2_-nf4p57xbnh.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/elshafay/_next/static/media/941d061a2bd9e7fe-s.p.3ik2qu-u9tgho.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"codes","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"teacher","h":64,"c":"$Q2"}]]
+0:{"b":"TRQc9O8PyedI7ebCDnbt1","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
