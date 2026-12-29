@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fcheckout\u002F[course]","\u002Fcourses\u002F[course]","\u002Fgrades\u002F[grade]","\u002Flearn\u002F[lesson]","\u002Fteacher\u002Fcourses\u002F[id]","\u002Fteacher\u002Fcourses\u002F[id]\u002F[lesson]","\u002Fteacher\u002Fexams\u002F[id]","\u002Fteacher\u002Fstudents\u002F[id]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
